@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 4 | 14 | 0 | 4 | 7 |
-| last60d | 2026-10-13 | 1 | 13 | 33 | 0 | 5 | 15 |
-| 90d | 2026-09-13 | 1 | 18 | 40 | 0 | 5 | 23 |
-| last180d | 2026-06-15 | 2 | 55 | 49 | 4 | 11 | 58 |
-| 360d | 2025-12-17 | 7 | 115 | 59 | 24 | 23 | 121 |
-| last720d | 2024-12-22 | 17 | 273 | 67 | 58 | 45 | 279 |
+| 30d | 2026-11-13 | 0 | 4 | 12 | 0 | 4 | 6 |
+| last60d | 2026-10-14 | 1 | 12 | 33 | 0 | 5 | 14 |
+| 90d | 2026-09-14 | 1 | 18 | 40 | 0 | 5 | 21 |
+| last180d | 2026-06-16 | 2 | 54 | 47 | 4 | 11 | 51 |
+| 360d | 2025-12-18 | 7 | 115 | 59 | 24 | 23 | 121 |
+| last720d | 2024-12-23 | 17 | 271 | 67 | 58 | 45 | 279 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for arduino-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:33:35Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T15:01:31Z._
