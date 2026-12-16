@@ -14,11 +14,11 @@ x install arduino-cli
 
 ## Code insight
 
-Total: **1,041,799** lines of code across **803** files in the top 5 languages.
+Total: **1,042,077** lines of code across **803** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 929,735 | 0 | 41 | 116 |
+| Json | 930,013 | 0 | 41 | 116 |
 | Go | 72,164 | 11,935 | 10,651 | 405 |
 | Cpp | 26,421 | 84,848 | 39,387 | 32 |
 | Arduino | 4,452 | 484 | 508 | 157 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.6.0` (2026-11-10)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-16
 - **Assets in release**: 20
 
 ## Popularity
 
-- **Stars**: 5,117 · **Forks**: 511 · **Open issues**: 1,120 · **Contributors**: 105
+- **Stars**: 5,117 · **Forks**: 512 · **Open issues**: 1,121 · **Contributors**: 105
 
 ## Totals (cumulative)
 
-- **Releases**: 180 · **Merged PRs**: 1808 · **Open PRs**: 72 · **Closed issues**: 898 · **Open issues**: 222 · **Commits**: 2998
+- **Releases**: 180 · **Merged PRs**: 1818 · **Open PRs**: 60 · **Closed issues**: 898 · **Open issues**: 223 · **Commits**: 3008
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 5 | 12 | 0 | 4 | 7 |
-| last60d | 2026-10-16 | 1 | 13 | 26 | 0 | 5 | 15 |
-| 90d | 2026-09-16 | 1 | 19 | 33 | 0 | 5 | 22 |
-| last180d | 2026-06-18 | 2 | 53 | 40 | 4 | 11 | 52 |
-| 360d | 2025-12-20 | 7 | 116 | 52 | 24 | 23 | 122 |
-| last720d | 2024-12-25 | 17 | 271 | 60 | 57 | 45 | 276 |
+| 30d | 2026-11-16 | 0 | 7 | 9 | 0 | 5 | 17 |
+| last60d | 2026-10-17 | 1 | 18 | 22 | 0 | 5 | 25 |
+| 90d | 2026-09-17 | 1 | 26 | 27 | 0 | 6 | 32 |
+| last180d | 2026-06-19 | 2 | 56 | 33 | 4 | 12 | 62 |
+| 360d | 2025-12-21 | 7 | 125 | 42 | 24 | 24 | 132 |
+| last720d | 2024-12-26 | 17 | 281 | 48 | 57 | 46 | 286 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for arduino-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:29:05Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T12:21:41Z._
