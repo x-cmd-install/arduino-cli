@@ -14,12 +14,12 @@ x install arduino-cli
 
 ## 代码洞察
 
-合计: **1,042,077** 行代码（覆盖前 5 种语言、共 **803** 个文件）。
+合计: **1,042,317** 行代码（覆盖前 5 种语言、共 **803** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Json | 930,013 | 0 | 41 | 116 |
-| Go | 72,164 | 11,935 | 10,651 | 405 |
+| Go | 72,398 | 11,959 | 10,670 | 405 |
 | Cpp | 26,421 | 84,848 | 39,387 | 32 |
 | Arduino | 4,452 | 484 | 508 | 157 |
 | CHeader | 3,566 | 908 | 679 | 93 |
@@ -42,53 +42,53 @@ x install arduino-cli
 
 ## 发布
 
-- **最新版本**: `v1.6.0` (2026-11-10)
-- **最近提交**: 2026-12-16
+- **最新版本**: `v1.6.1` (2026-12-17)
+- **最近提交**: 2026-12-17
 - **Release 含资产**: 20 个
 
 ## 流行度
 
-- **Star**: 5,117 · **Fork**: 512 · **开放 issue**: 1,121 · **贡献者**: 105
+- **Star**: 5,117 · **Fork**: 512 · **开放 issue**: 1,122 · **贡献者**: 105
 
 ## 累计统计
 
-- **发布数**: 180 · **已合并 PR**: 1818 · **开放 PR**: 60 · **已关闭 issue**: 898 · **开放 issue**: 223 · **提交数**: 3008
+- **发布数**: 181 · **已合并 PR**: 1823 · **开放 PR**: 54 · **已关闭 issue**: 898 · **开放 issue**: 224 · **提交数**: 3013
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 7 | 9 | 0 | 5 | 17 |
-| last60d | 2026-10-17 | 1 | 18 | 22 | 0 | 5 | 25 |
-| 90d | 2026-09-17 | 1 | 26 | 27 | 0 | 6 | 32 |
-| last180d | 2026-06-19 | 2 | 56 | 33 | 4 | 12 | 62 |
-| 360d | 2025-12-21 | 7 | 125 | 42 | 24 | 24 | 132 |
-| last720d | 2024-12-26 | 17 | 281 | 48 | 57 | 46 | 286 |
+| 30d | 2026-11-18 | 1 | 10 | 5 | 0 | 6 | 22 |
+| last60d | 2026-10-19 | 2 | 22 | 16 | 0 | 6 | 30 |
+| 90d | 2026-09-19 | 2 | 30 | 22 | 0 | 7 | 37 |
+| last180d | 2026-06-21 | 3 | 60 | 28 | 4 | 13 | 67 |
+| 360d | 2025-12-23 | 8 | 129 | 36 | 24 | 25 | 137 |
+| last720d | 2024-12-28 | 18 | 286 | 42 | 57 | 47 | 291 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [1.6.0-checksums.txt](https://github.com/arduino/arduino-cli/releases/download/v1.6.0/1.6.0-checksums.txt) | 1.8 KiB | `other` |
-| [arduino-cli_1.6.0-1_amd64.deb](https://github.com/arduino/arduino-cli/releases/download/v1.6.0/arduino-cli_1.6.0-1_amd64.deb) | 16.4 MiB | `runtime/deb/amd64` |
-| [arduino-cli_1.6.0-1_arm64.deb](https://github.com/arduino/arduino-cli/releases/download/v1.6.0/arduino-cli_1.6.0-1_arm64.deb) | 14.7 MiB | `runtime/deb/arm64` |
-| [arduino-cli_1.6.0-1_armel.deb](https://github.com/arduino/arduino-cli/releases/download/v1.6.0/arduino-cli_1.6.0-1_armel.deb) | 14.7 MiB | `other` |
-| [arduino-cli_1.6.0-1_armhf.deb](https://github.com/arduino/arduino-cli/releases/download/v1.6.0/arduino-cli_1.6.0-1_armhf.deb) | 14.7 MiB | `runtime/deb/armhf` |
-| [arduino-cli_1.6.0-1_i386.deb](https://github.com/arduino/arduino-cli/releases/download/v1.6.0/arduino-cli_1.6.0-1_i386.deb) | 15.7 MiB | `runtime/deb/i386` |
-| [arduino-cli_1.6.0_configuration.schema.json](https://github.com/arduino/arduino-cli/releases/download/v1.6.0/arduino-cli_1.6.0_configuration.schema.json) | 8.2 KiB | `other` |
-| [arduino-cli_1.6.0_Linux_32bit.tar.gz](https://github.com/arduino/arduino-cli/releases/download/v1.6.0/arduino-cli_1.6.0_Linux_32bit.tar.gz) | 18.6 MiB | `native/unknown` |
-| [arduino-cli_1.6.0_Linux_64bit.tar.gz](https://github.com/arduino/arduino-cli/releases/download/v1.6.0/arduino-cli_1.6.0_Linux_64bit.tar.gz) | 19.2 MiB | `native/unknown` |
-| [arduino-cli_1.6.0_Linux_ARM64.tar.gz](https://github.com/arduino/arduino-cli/releases/download/v1.6.0/arduino-cli_1.6.0_Linux_ARM64.tar.gz) | 17.5 MiB | `native/linux/arm64` |
-| [arduino-cli_1.6.0_Linux_ARMv6.tar.gz](https://github.com/arduino/arduino-cli/releases/download/v1.6.0/arduino-cli_1.6.0_Linux_ARMv6.tar.gz) | 17.9 MiB | `native/linux/arm` |
-| [arduino-cli_1.6.0_Linux_ARMv7.tar.gz](https://github.com/arduino/arduino-cli/releases/download/v1.6.0/arduino-cli_1.6.0_Linux_ARMv7.tar.gz) | 17.9 MiB | `native/linux/arm` |
-| [arduino-cli_1.6.0_macOS_64bit.tar.gz](https://github.com/arduino/arduino-cli/releases/download/v1.6.0/arduino-cli_1.6.0_macOS_64bit.tar.gz) | 20.8 MiB | `native/darwin/x64` |
-| [arduino-cli_1.6.0_macOS_ARM64.tar.gz](https://github.com/arduino/arduino-cli/releases/download/v1.6.0/arduino-cli_1.6.0_macOS_ARM64.tar.gz) | 18.4 MiB | `native/darwin/arm64` |
-| [arduino-cli_1.6.0_proto.zip](https://github.com/arduino/arduino-cli/releases/download/v1.6.0/arduino-cli_1.6.0_proto.zip) | 28.4 KiB | `other` |
-| [arduino-cli_1.6.0_Windows_32bit.zip](https://github.com/arduino/arduino-cli/releases/download/v1.6.0/arduino-cli_1.6.0_Windows_32bit.zip) | 19.0 MiB | `native/win/x64` |
-| [arduino-cli_1.6.0_Windows_64bit.msi](https://github.com/arduino/arduino-cli/releases/download/v1.6.0/arduino-cli_1.6.0_Windows_64bit.msi) | 19.9 MiB | `native/win/x64` |
-| [arduino-cli_1.6.0_Windows_64bit.zip](https://github.com/arduino/arduino-cli/releases/download/v1.6.0/arduino-cli_1.6.0_Windows_64bit.zip) | 19.5 MiB | `native/win/x64` |
-| [arduino-cli_1.6.0_Windows_ARM64.zip](https://github.com/arduino/arduino-cli/releases/download/v1.6.0/arduino-cli_1.6.0_Windows_ARM64.zip) | 17.7 MiB | `native/win/arm64` |
-| [CHANGELOG.md](https://github.com/arduino/arduino-cli/releases/download/v1.6.0/CHANGELOG.md) | 1.8 KiB | `other` |
+| [1.6.1-checksums.txt](https://github.com/arduino/arduino-cli/releases/download/v1.6.1/1.6.1-checksums.txt) | 1.8 KiB | `other` |
+| [arduino-cli_1.6.1-1_amd64.deb](https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1-1_amd64.deb) | 17.3 MiB | `runtime/deb/amd64` |
+| [arduino-cli_1.6.1-1_arm64.deb](https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1-1_arm64.deb) | 15.5 MiB | `runtime/deb/arm64` |
+| [arduino-cli_1.6.1-1_armel.deb](https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1-1_armel.deb) | 15.5 MiB | `other` |
+| [arduino-cli_1.6.1-1_armhf.deb](https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1-1_armhf.deb) | 15.5 MiB | `runtime/deb/armhf` |
+| [arduino-cli_1.6.1-1_i386.deb](https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1-1_i386.deb) | 16.6 MiB | `runtime/deb/i386` |
+| [arduino-cli_1.6.1_configuration.schema.json](https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_configuration.schema.json) | 8.2 KiB | `other` |
+| [arduino-cli_1.6.1_Linux_32bit.tar.gz](https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_Linux_32bit.tar.gz) | 19.6 MiB | `native/unknown` |
+| [arduino-cli_1.6.1_Linux_64bit.tar.gz](https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_Linux_64bit.tar.gz) | 20.2 MiB | `native/unknown` |
+| [arduino-cli_1.6.1_Linux_ARM64.tar.gz](https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_Linux_ARM64.tar.gz) | 18.5 MiB | `native/linux/arm64` |
+| [arduino-cli_1.6.1_Linux_ARMv6.tar.gz](https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_Linux_ARMv6.tar.gz) | 18.9 MiB | `native/linux/arm` |
+| [arduino-cli_1.6.1_Linux_ARMv7.tar.gz](https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_Linux_ARMv7.tar.gz) | 18.9 MiB | `native/linux/arm` |
+| [arduino-cli_1.6.1_macOS_64bit.tar.gz](https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_macOS_64bit.tar.gz) | 21.9 MiB | `native/darwin/x64` |
+| [arduino-cli_1.6.1_macOS_ARM64.tar.gz](https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_macOS_ARM64.tar.gz) | 19.4 MiB | `native/darwin/arm64` |
+| [arduino-cli_1.6.1_proto.zip](https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_proto.zip) | 28.4 KiB | `other` |
+| [arduino-cli_1.6.1_Windows_32bit.zip](https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_Windows_32bit.zip) | 20.1 MiB | `native/win/x64` |
+| [arduino-cli_1.6.1_Windows_64bit.msi](https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_Windows_64bit.msi) | 21.0 MiB | `native/win/x64` |
+| [arduino-cli_1.6.1_Windows_64bit.zip](https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_Windows_64bit.zip) | 20.5 MiB | `native/win/x64` |
+| [arduino-cli_1.6.1_Windows_ARM64.zip](https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_Windows_ARM64.zip) | 18.7 MiB | `native/win/arm64` |
+| [CHANGELOG.md](https://github.com/arduino/arduino-cli/releases/download/v1.6.1/CHANGELOG.md) | 652 B | `other` |
 
 ## 改进这些数据
 
@@ -99,4 +99,4 @@ arduino-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261216.yml` · 2026-12-16T12:21:42Z._
+_数据快照: `data/card/261218.yml` · 2026-12-18T06:14:35Z._
