@@ -14,12 +14,12 @@ x install arduino-cli
 
 ## Code insight
 
-Total: **1,042,317** lines of code across **803** files in the top 5 languages.
+Total: **1,042,467** lines of code across **805** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 930,013 | 0 | 41 | 116 |
-| Go | 72,398 | 11,959 | 10,670 | 405 |
+| Go | 72,548 | 11,997 | 10,687 | 407 |
 | Cpp | 26,421 | 84,848 | 39,387 | 32 |
 | Arduino | 4,452 | 484 | 508 | 157 |
 | CHeader | 3,566 | 908 | 679 | 93 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.6.1` (2026-12-17)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-23
 - **Assets in release**: 20
 
 ## Popularity
 
-- **Stars**: 5,120 · **Forks**: 511 · **Open issues**: 1,123 · **Contributors**: 106
+- **Stars**: 5,121 · **Forks**: 511 · **Open issues**: 1,124 · **Contributors**: 108
 
 ## Totals (cumulative)
 
-- **Releases**: 181 · **Merged PRs**: 1824 · **Open PRs**: 64 · **Closed issues**: 898 · **Open issues**: 225 · **Commits**: 3014
+- **Releases**: 181 · **Merged PRs**: 1826 · **Open PRs**: 62 · **Closed issues**: 899 · **Open issues**: 225 · **Commits**: 3016
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 11 | 15 | 0 | 5 | 21 |
-| last60d | 2026-10-24 | 2 | 20 | 26 | 0 | 7 | 28 |
-| 90d | 2026-09-24 | 2 | 28 | 29 | 0 | 8 | 35 |
-| last180d | 2026-06-26 | 3 | 60 | 38 | 3 | 14 | 68 |
-| 360d | 2025-12-28 | 8 | 130 | 46 | 23 | 26 | 138 |
-| last720d | 2025-01-02 | 18 | 287 | 52 | 56 | 48 | 1 |
+| 30d | 2026-11-24 | 1 | 12 | 13 | 1 | 4 | 23 |
+| last60d | 2026-10-25 | 2 | 22 | 24 | 1 | 7 | 30 |
+| 90d | 2026-09-25 | 2 | 29 | 27 | 1 | 8 | 37 |
+| last180d | 2026-06-27 | 3 | 62 | 36 | 3 | 14 | 70 |
+| 360d | 2025-12-29 | 8 | 132 | 44 | 24 | 26 | 140 |
+| last720d | 2025-01-03 | 18 | 289 | 50 | 57 | 48 | 294 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for arduino-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:10:00Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:48:02Z._
