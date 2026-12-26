@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,121 · **Forks**: 512 · **Open issues**: 1,124 · **Contributors**: 108
+- **Stars**: 5,121 · **Forks**: 513 · **Open issues**: 1,124 · **Contributors**: 108
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 12 | 14 | 1 | 4 | 23 |
-| last60d | 2026-10-26 | 2 | 21 | 23 | 1 | 7 | 30 |
-| 90d | 2026-09-26 | 2 | 29 | 27 | 1 | 8 | 37 |
-| last180d | 2026-06-28 | 3 | 62 | 37 | 3 | 14 | 70 |
-| 360d | 2025-12-30 | 8 | 132 | 45 | 24 | 26 | 140 |
-| last720d | 2025-01-04 | 18 | 289 | 51 | 57 | 48 | 294 |
+| 30d | 2026-11-26 | 1 | 11 | 14 | 1 | 4 | 23 |
+| last60d | 2026-10-27 | 2 | 20 | 23 | 1 | 7 | 30 |
+| 90d | 2026-09-27 | 2 | 29 | 27 | 1 | 8 | 37 |
+| last180d | 2026-06-29 | 3 | 62 | 37 | 3 | 14 | 70 |
+| 360d | 2025-12-31 | 8 | 132 | 45 | 24 | 26 | 140 |
+| last720d | 2025-01-05 | 18 | 289 | 51 | 57 | 48 | 294 |
 
 ## Release assets
 
@@ -90,21 +90,6 @@ Lowest-scoring checks:
 | [arduino-cli_1.6.1_Windows_ARM64.zip](https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_Windows_ARM64.zip) | 18.7 MiB | `native/win/arm64` |
 | [CHANGELOG.md](https://github.com/arduino/arduino-cli/releases/download/v1.6.1/CHANGELOG.md) | 652 B | `other` |
 
-## Distribution status
-
-Reported by **57** distros on [repology.org](https://repology.org/project/arduino-cli). **13** are ✅ on the latest upstream release, **36** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.6.0` | ⚠️ outdated |
-| Debian 14 | `1.6.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.2.2` | ⚠️ outdated |
-| Arch | `1.6.1` | ✅ latest |
-| Homebrew | `1.6.1` | ✅ latest |
-| Nix unstable | `1.6.0` | ⚠️ outdated |
-| Void | `1.6.1` | ✅ latest |
-| Alpine edge | `1.5.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for arduino-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `arduino-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -114,4 +99,4 @@ Install metadata for arduino-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:09:38Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:45:11Z._
