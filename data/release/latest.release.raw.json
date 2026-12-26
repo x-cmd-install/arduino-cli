@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1812,
       "digest": "sha256:9f4c9d563fa653b3e042f370297600a9f8108ac596781108e66723ca16469be6",
-      "download_count": 3984,
+      "download_count": 4561,
       "created_at": "2026-12-17T17:19:10Z",
       "updated_at": "2026-12-17T17:19:11Z",
       "browser_download_url": "https://github.com/arduino/arduino-cli/releases/download/v1.6.1/1.6.1-checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 18108940,
       "digest": "sha256:2cab2dea6e1d3ab3e622d12ea469253e391af385d347e21502fb7884cc37c018",
-      "download_count": 221,
+      "download_count": 247,
       "created_at": "2026-12-17T17:19:06Z",
       "updated_at": "2026-12-17T17:19:09Z",
       "browser_download_url": "https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1-1_amd64.deb"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 16225896,
       "digest": "sha256:831a09cb6837cf84df7fe2d61e782c0c04bd327b861c9eb1cf38f27a9754e64f",
-      "download_count": 99,
+      "download_count": 106,
       "created_at": "2026-12-17T17:19:04Z",
       "updated_at": "2026-12-17T17:19:05Z",
       "browser_download_url": "https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1-1_arm64.deb"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 16275292,
       "digest": "sha256:8da25b50e7d23afbe1f77e270de5c68167f55da627c68ae5aaaf7cfc5ba0207c",
-      "download_count": 71,
+      "download_count": 76,
       "created_at": "2026-12-17T17:19:02Z",
       "updated_at": "2026-12-17T17:19:04Z",
       "browser_download_url": "https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1-1_armel.deb"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 16264964,
       "digest": "sha256:2d52bae096a26fa3870e2b73fd55e8cdf54e65869782aca0d1dc54d64f74afa5",
-      "download_count": 74,
+      "download_count": 80,
       "created_at": "2026-12-17T17:19:00Z",
       "updated_at": "2026-12-17T17:19:02Z",
       "browser_download_url": "https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1-1_armhf.deb"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 17427584,
       "digest": "sha256:47758516a609dc406fcb0967f60e6bdb651bca1751fc8183d1c4b47ed943b19d",
-      "download_count": 82,
+      "download_count": 88,
       "created_at": "2026-12-17T17:18:59Z",
       "updated_at": "2026-12-17T17:19:00Z",
       "browser_download_url": "https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1-1_i386.deb"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 8402,
       "digest": "sha256:a6f437c30887dbb8f14ca21e8076292371071f40656b4bec2744fc1238412a0a",
-      "download_count": 79,
+      "download_count": 85,
       "created_at": "2026-12-17T17:18:40Z",
       "updated_at": "2026-12-17T17:18:41Z",
       "browser_download_url": "https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_configuration.schema.json"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 20586998,
       "digest": "sha256:29bbc3ce37f77cd88b46dae983bbfc0bfc86cf8e31c304dbb90b7d895af74ee3",
-      "download_count": 85,
+      "download_count": 92,
       "created_at": "2026-12-17T17:18:56Z",
       "updated_at": "2026-12-17T17:18:58Z",
       "browser_download_url": "https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_Linux_32bit.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 21219149,
       "digest": "sha256:dfc19ec8da960ac5ab8b527a8964ce1ba9252b29bf025971c496efc3294f24c4",
-      "download_count": 82656,
+      "download_count": 93333,
       "created_at": "2026-12-17T17:18:54Z",
       "updated_at": "2026-12-17T17:18:55Z",
       "browser_download_url": "https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_Linux_64bit.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 19411926,
       "digest": "sha256:99d1399218d0ff6979356c922a90758829537ca69835dc0cd85244cf6bb985c6",
-      "download_count": 1049,
+      "download_count": 1168,
       "created_at": "2026-12-17T17:18:52Z",
       "updated_at": "2026-12-17T17:18:53Z",
       "browser_download_url": "https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_Linux_ARM64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 19849207,
       "digest": "sha256:be1c28b7114d04088f1234ae13362e5a93bdb1cf21283c05f669cfe2696f84a4",
-      "download_count": 62,
+      "download_count": 70,
       "created_at": "2026-12-17T17:18:50Z",
       "updated_at": "2026-12-17T17:18:51Z",
       "browser_download_url": "https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_Linux_ARMv6.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 19832498,
       "digest": "sha256:ae9780eafffe51f31cf6e85d674a67edefd9e18e0c7518f21341fb0e67e88507",
-      "download_count": 84,
+      "download_count": 92,
       "created_at": "2026-12-17T17:18:48Z",
       "updated_at": "2026-12-17T17:18:50Z",
       "browser_download_url": "https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_Linux_ARMv7.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 22936000,
       "digest": "sha256:b8573ef13a7bac853028d70dcb286df98ca925f5f747c03f3f3adebf012c8271",
-      "download_count": 448,
+      "download_count": 500,
       "created_at": "2026-12-17T17:18:37Z",
       "updated_at": "2026-12-17T17:18:40Z",
       "browser_download_url": "https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_macOS_64bit.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 20365002,
       "digest": "sha256:cd697d98d9ae4453e20d3858cb10526180a6cf1d56bf410894ffaee74a8e1c72",
-      "download_count": 1539,
+      "download_count": 1753,
       "created_at": "2026-12-17T17:18:35Z",
       "updated_at": "2026-12-17T17:18:36Z",
       "browser_download_url": "https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_macOS_ARM64.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 29053,
       "digest": "sha256:477904dd579632ad8db7100bf2671ef8e07d1a68bc49591ee06fd06036b74b25",
-      "download_count": 167,
+      "download_count": 181,
       "created_at": "2026-12-17T17:18:33Z",
       "updated_at": "2026-12-17T17:18:34Z",
       "browser_download_url": "https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_proto.zip"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 21101718,
       "digest": "sha256:ca10700afe5d43965811b5cb73d124e6125f3574b6899ea6d34f0eb36ed1b50f",
-      "download_count": 112,
+      "download_count": 125,
       "created_at": "2026-12-17T17:18:47Z",
       "updated_at": "2026-12-17T17:18:48Z",
       "browser_download_url": "https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_Windows_32bit.zip"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 22016000,
       "digest": "sha256:5da931de88c62b9bc2c37c47656534ea901c21feb9d1f84122472814006cfeb8",
-      "download_count": 6698,
+      "download_count": 7338,
       "created_at": "2026-12-17T17:18:45Z",
       "updated_at": "2026-12-17T17:18:46Z",
       "browser_download_url": "https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_Windows_64bit.msi"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 21511459,
       "digest": "sha256:af2575009a30a0e7963985322857c8ec2439f8ed026c06f293219ee314f99d87",
-      "download_count": 8629,
+      "download_count": 9739,
       "created_at": "2026-12-17T17:18:43Z",
       "updated_at": "2026-12-17T17:18:44Z",
       "browser_download_url": "https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_Windows_64bit.zip"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 19566440,
       "digest": "sha256:f2d8984f87bc29b19fd6d0db12d43ddc67babb644a2571024a8a9c8adb894034",
-      "download_count": 97,
+      "download_count": 114,
       "created_at": "2026-12-17T17:18:41Z",
       "updated_at": "2026-12-17T17:18:43Z",
       "browser_download_url": "https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_Windows_ARM64.zip"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 652,
       "digest": "sha256:0aa69437022fb78faf2cce71ff46cce22d813eac50f5ecd24fef44e0ad81deb4",
-      "download_count": 39,
+      "download_count": 42,
       "created_at": "2026-12-17T17:19:10Z",
       "updated_at": "2026-12-17T17:19:10Z",
       "browser_download_url": "https://github.com/arduino/arduino-cli/releases/download/v1.6.1/CHANGELOG.md"
