@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,123 · **Forks**: 514 · **Open issues**: 1,124 · **Contributors**: 108
+- **Stars**: 5,125 · **Forks**: 515 · **Open issues**: 1,124 · **Contributors**: 108
 
 ## Totals (cumulative)
 
-- **Releases**: 181 · **Merged PRs**: 1827 · **Open PRs**: 63 · **Closed issues**: 899 · **Open issues**: 225 · **Commits**: 3017
+- **Releases**: 181 · **Merged PRs**: 1827 · **Open PRs**: 64 · **Closed issues**: 899 · **Open issues**: 225 · **Commits**: 3017
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 8 | 15 | 1 | 4 | 20 |
-| last60d | 2026-10-29 | 2 | 20 | 24 | 1 | 7 | 31 |
-| 90d | 2026-09-29 | 2 | 27 | 27 | 1 | 8 | 36 |
-| last180d | 2026-07-01 | 3 | 62 | 37 | 3 | 14 | 69 |
-| 360d | 2026-01-02 | 8 | 133 | 45 | 24 | 26 | 140 |
-| last720d | 2025-01-07 | 18 | 287 | 51 | 57 | 48 | 295 |
+| 30d | 2026-11-29 | 1 | 8 | 13 | 1 | 4 | 20 |
+| last60d | 2026-10-30 | 2 | 20 | 25 | 1 | 7 | 31 |
+| 90d | 2026-09-30 | 2 | 27 | 28 | 1 | 8 | 36 |
+| last180d | 2026-07-02 | 3 | 62 | 38 | 3 | 14 | 69 |
+| 360d | 2026-01-03 | 8 | 133 | 46 | 24 | 26 | 140 |
+| last720d | 2025-01-08 | 18 | 286 | 52 | 57 | 48 | 291 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for arduino-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:37:11Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:00:29Z._
