@@ -26,7 +26,7 @@ Total: **1,042,467** lines of code across **805** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.8 / 10**
+Overall score: **6 / 10**
 
 Lowest-scoring checks:
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,126 · **Forks**: 514 · **Open issues**: 1,124 · **Contributors**: 108
+- **Stars**: 5,127 · **Forks**: 515 · **Open issues**: 1,125 · **Contributors**: 108
 
 ## Totals (cumulative)
 
-- **Releases**: 181 · **Merged PRs**: 1828 · **Open PRs**: 64 · **Closed issues**: 899 · **Open issues**: 225 · **Commits**: 3018
+- **Releases**: 181 · **Merged PRs**: 1828 · **Open PRs**: 66 · **Closed issues**: 899 · **Open issues**: 226 · **Commits**: 3018
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 9 | 14 | 1 | 4 | 21 |
-| last60d | 2026-11-01 | 2 | 21 | 26 | 1 | 7 | 32 |
-| 90d | 2026-10-02 | 2 | 27 | 29 | 1 | 8 | 37 |
-| last180d | 2026-07-04 | 3 | 63 | 39 | 3 | 14 | 70 |
-| 360d | 2026-01-05 | 8 | 134 | 47 | 23 | 26 | 141 |
-| last720d | 2025-01-10 | 18 | 284 | 52 | 57 | 48 | 291 |
+| 30d | 2026-12-02 | 1 | 8 | 16 | 1 | 5 | 21 |
+| last60d | 2026-11-02 | 2 | 21 | 28 | 1 | 8 | 32 |
+| 90d | 2026-10-03 | 2 | 27 | 31 | 1 | 9 | 37 |
+| last180d | 2026-07-05 | 3 | 63 | 41 | 3 | 15 | 70 |
+| 360d | 2026-01-06 | 8 | 134 | 49 | 23 | 26 | 141 |
+| last720d | 2025-01-11 | 18 | 284 | 54 | 57 | 49 | 291 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for arduino-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:24:34Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:41:37Z._
