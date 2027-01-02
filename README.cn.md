@@ -58,12 +58,12 @@ x install arduino-cli
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 8 | 16 | 1 | 5 | 21 |
-| last60d | 2026-11-02 | 2 | 21 | 28 | 1 | 8 | 32 |
-| 90d | 2026-10-03 | 2 | 27 | 31 | 1 | 9 | 37 |
-| last180d | 2026-07-05 | 3 | 63 | 41 | 3 | 15 | 70 |
-| 360d | 2026-01-06 | 8 | 134 | 49 | 23 | 26 | 141 |
-| last720d | 2025-01-11 | 18 | 284 | 54 | 57 | 49 | 291 |
+| 30d | 2026-12-03 | 1 | 8 | 16 | 1 | 5 | 21 |
+| last60d | 2026-11-03 | 2 | 20 | 28 | 1 | 8 | 32 |
+| 90d | 2026-10-04 | 2 | 27 | 31 | 1 | 9 | 37 |
+| last180d | 2026-07-06 | 3 | 62 | 41 | 3 | 15 | 70 |
+| 360d | 2026-01-07 | 8 | 134 | 49 | 23 | 26 | 141 |
+| last720d | 2025-01-12 | 18 | 284 | 54 | 57 | 49 | 291 |
 
 ## Release 资产
 
@@ -90,6 +90,21 @@ x install arduino-cli
 | [arduino-cli_1.6.1_Windows_ARM64.zip](https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_Windows_ARM64.zip) | 18.7 MiB | `native/win/arm64` |
 | [CHANGELOG.md](https://github.com/arduino/arduino-cli/releases/download/v1.6.1/CHANGELOG.md) | 652 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/arduino-cli) 上共有 **58** 个发行版报告此项目。**18** 个 ✅ 已是最新上游版本，**31** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `1.6.0` | 🪦 legacy |
+| Debian 14 | `1.6.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.2.2` | ⚠️ outdated |
+| Arch | `1.6.1` | ✅ latest |
+| Homebrew | `1.6.1` | ✅ latest |
+| Nix unstable | `1.6.1` | ✅ latest |
+| Void | `1.6.1` | ✅ latest |
+| Alpine edge | `1.5.1` | ⚠️ outdated |
+
 ## 改进这些数据
 
 arduino-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `arduino-cli` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -99,4 +114,4 @@ arduino-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T07:41:38Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T07:22:34Z._

@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 8 | 16 | 1 | 5 | 21 |
-| last60d | 2026-11-02 | 2 | 21 | 28 | 1 | 8 | 32 |
-| 90d | 2026-10-03 | 2 | 27 | 31 | 1 | 9 | 37 |
-| last180d | 2026-07-05 | 3 | 63 | 41 | 3 | 15 | 70 |
-| 360d | 2026-01-06 | 8 | 134 | 49 | 23 | 26 | 141 |
-| last720d | 2025-01-11 | 18 | 284 | 54 | 57 | 49 | 291 |
+| 30d | 2026-12-03 | 1 | 8 | 16 | 1 | 5 | 21 |
+| last60d | 2026-11-03 | 2 | 20 | 28 | 1 | 8 | 32 |
+| 90d | 2026-10-04 | 2 | 27 | 31 | 1 | 9 | 37 |
+| last180d | 2026-07-06 | 3 | 62 | 41 | 3 | 15 | 70 |
+| 360d | 2026-01-07 | 8 | 134 | 49 | 23 | 26 | 141 |
+| last720d | 2025-01-12 | 18 | 284 | 54 | 57 | 49 | 291 |
 
 ## Release assets
 
@@ -90,6 +90,21 @@ Lowest-scoring checks:
 | [arduino-cli_1.6.1_Windows_ARM64.zip](https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_Windows_ARM64.zip) | 18.7 MiB | `native/win/arm64` |
 | [CHANGELOG.md](https://github.com/arduino/arduino-cli/releases/download/v1.6.1/CHANGELOG.md) | 652 B | `other` |
 
+## Distribution status
+
+Reported by **58** distros on [repology.org](https://repology.org/project/arduino-cli). **18** are ✅ on the latest upstream release, **31** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.6.0` | 🪦 legacy |
+| Debian 14 | `1.6.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.2.2` | ⚠️ outdated |
+| Arch | `1.6.1` | ✅ latest |
+| Homebrew | `1.6.1` | ✅ latest |
+| Nix unstable | `1.6.1` | ✅ latest |
+| Void | `1.6.1` | ✅ latest |
+| Alpine edge | `1.5.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for arduino-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `arduino-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -99,4 +114,4 @@ Install metadata for arduino-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:41:37Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:22:33Z._
